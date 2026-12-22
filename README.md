@@ -18,8 +18,8 @@
 | 地址 | 说明 |
 | --- | --- |
 | https://keknnai.github.io/cet-postgrad-study-library/ | **GitHub Pages 在线演示（推荐）**，来自本仓库 `main` 分支 |
-| https://guoxian-study-2026741127.surge.sh/ | 豆包原型公开版（内嵌豆包原应用，保留豆包大模型 AI 能力） |
-| https://4ms57e53cudfq.doubaoapps.com/app/app_17m9faxa83s | 豆包工作 / 妙搭原应用原型 |
+| https://guoxian-study-2026741127.surge.sh/ | Surge 镜像，与 GitHub Pages 部署同一份独立源码 |
+| https://4ms57e53cudfq.doubaoapps.com/app/app_17m9faxa83s | 豆包工作 / 妙搭原应用原型（含豆包大模型能力，供对照） |
 
 > 在线演示为纯静态站点，资料问答、作文批改、翻译润色会调用公开的第三方 AI/语言服务（LanguageTool、MyMemory），需要联网；不保存任何个人账号信息。
 
@@ -80,7 +80,7 @@
   - 作文批改 → LanguageTool 语法检查 + 规则评分/表达建议；
   - 翻译润色 → MyMemory 机器翻译 + 表达整理/说明。
 - 这样做的原因：纯静态页面没有后端，无法安全保存大模型 API Key；公开演示也不需要用户配置密钥。若需要，可在 `assets/js/config.js` 中把外部服务替换为自己的代理接口或大模型 API 网关。
-- 原型的豆包大模型入口仍可从 `https://guoxian-study-2026741127.surge.sh/` 访问，用于对照两种实现。
+- 原型的豆包大模型入口仍可通过原应用链接访问，用于对照两种实现；GitHub Pages 与 Surge 镜像均部署本仓库的独立源码版。
 
 ## 本地运行
 
