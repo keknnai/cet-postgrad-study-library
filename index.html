@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>过线资料室 · 四六级考研资料库</title>
+  <meta name="description" content="过线资料室：面向四六级与考研备考学生的资料索引与智能学习工作台，支持资料检索、收藏、资料问答、作文批改与翻译润色。">
+  <meta name="author" content="杨盛涛 2026741127">
+  <meta name="theme-color" content="#215039">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="过线资料室首页">
+        <span class="brand-mark" aria-hidden="true">过<span class="brand-dot"></span></span>
+        <span class="brand-text">
+          <span class="brand-name">过线资料室</span>
+          <span class="brand-sub">四六级 · 考研资料索引</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a class="nav-link" href="#/" data-nav="home" aria-label="资料库">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="nav-full">资料库</span><span class="nav-short">资料</span>
+        </a>
+        <a class="nav-link" href="#/study" data-nav="study" aria-label="学习模式">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+          <span class="nav-full">学习模式</span><span class="nav-short">学习</span>
+        </a>
+        <a class="nav-link" href="#/favorites" data-nav="favorites" aria-label="我的收藏">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="nav-full">我的收藏</span><span class="nav-short">收藏</span>
+          <span class="nav-count" id="nav-fav-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>四六级 · 考研资料索引与学习工具</span>
+      <span class="footer-author">杨盛涛 · 2026741127</span>
+      <span>资料仅提供目录预览，不提供文件下载。</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">本页面需要开启 JavaScript 才能使用资料检索与学习功能。</div>
+  </noscript>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ai.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
