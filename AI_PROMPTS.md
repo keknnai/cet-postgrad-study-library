@@ -107,6 +107,7 @@
   - 修复翻译亮点在无术语命中时显示为"原文「语序调整」"的措辞问题。
 - 使用无头 Edge 在 1440×1000 与 390×844 下测试；测试用例与结果见 `docs/TESTING.md`。
 - 将仓库发布到 GitHub（https://github.com/keknnai/cet-postgrad-study-library），开启 GitHub Pages；之后把同一份独立源码同步发布到 Surge 镜像，保证两个公开地址内容一致。
+- 部署排错：更新 README/AI_PROMPTS 后 GitHub Pages 旧版构建报 `Page build failed.`，旧版本仍在线；在仓库根目录加入 `.nojekyll` 关闭 Jekyll 处理后重新构建成功。
 
 **人工判断与修改：**
 
